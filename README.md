@@ -1,0 +1,17 @@
+# Student Grade Tracker
+
+Java console application to manage student grades.
+
+## Features
+- Add student names and marks
+- Calculate average marks
+- Find highest and lowest scores
+- Display student report
+
+## Technologies Used
+- Java
+- OOP
+- ArrayList
+
+## Author
+Kavya V
